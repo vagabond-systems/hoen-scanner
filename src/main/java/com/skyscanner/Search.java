@@ -2,6 +2,7 @@ package com.skyscanner;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
+// this is a search request object that will be sent to the /search endpoint
 public class Search {
 
     @JsonProperty

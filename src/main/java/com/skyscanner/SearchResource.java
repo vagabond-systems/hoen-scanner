@@ -11,6 +11,7 @@ import jakarta.ws.rs.core.MediaType;
 import java.util.ArrayList;
 import java.util.List;
 
+// Exposes POST /search, which filters the loaded search results down to a given city.
 @Path("/search")
 @Consumes(MediaType.APPLICATION_JSON)
 @Produces(MediaType.APPLICATION_JSON)
@@ -25,6 +26,7 @@ public class SearchResource {
     @POST
     public List<SearchResult> search(@NotNull @Valid Search search) {
         List<SearchResult> response = new ArrayList<>();
+        // Keep only the results whose city matches the requested search city.
         for (SearchResult result : searchResults) {
             if (result.getCity().equals(search.getCity())) {
                 response.add(result);

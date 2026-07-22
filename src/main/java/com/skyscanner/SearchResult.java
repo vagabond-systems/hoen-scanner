@@ -2,6 +2,7 @@ package com.skyscanner;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
+// A single hotel or rental car search result, serialised back to JSON in /search responses.
 public class SearchResult {
 
     @JsonProperty
