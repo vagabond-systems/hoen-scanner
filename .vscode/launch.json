@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "HoenScannerApplication",
+            "request": "launch",
+            "mainClass": "com.skyscanner.HoenScannerApplication",
+            "projectName": "hoen-scanner",
+            "args": "server config.yml"
+        }
+    ]
+}
